@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="UTF-8">
+    <head>
+        <meta charset="vi">
+        <title>Mượn sách</title>
+    </head>
+    <body>
+        <script>
+            let number = +prompt("Hôm nay có bao nhiêu lượt mượn sách?: ");
+            for(let i = 1; i <= number; i++){
+                console.log("Nhập thông tin lượt mượn sách thứ: ", i);
+
+                let name = prompt("Tên người mượn: ");
+                let bookname = prompt("Tên sách: ");
+                let day = prompt("Số ngày mượn(từ 1 đến 30 ngày): ");
+
+                if(day > 14){
+                    console.log("Cảnh báo: Thời gian mượn vượt quy định (tối đa 14 ngày");
+                }else if(day <= 14){
+                    console.log("Mượn thành công: ");
+                }
+            }
+            console.log("Tổng số lượt mượn: ", number);
+        </script>
+    </body>
+</html>
